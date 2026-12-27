@@ -4,7 +4,7 @@
 
 Branching story and local save modules for After the Bell.
 
-[官网](https://www.thewyj.uk/) · [GitHub](https://github.com/WYJ0904/after-the-bell-engine) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
+[官网](https://thewyj.uk/) · [GitHub](https://github.com/WYJ0904/after-the-bell-engine) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
 
 ## 使用与验证
 
