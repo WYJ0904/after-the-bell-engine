@@ -2,8 +2,9 @@
   "name": "after-the-bell-engine",
   "private": true,
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scripts": {
-    "test": "node --test tests/story.test.js"
-  }
+    "test": "node --test"
+  },
+  "license": "AGPL-3.0-only"
 }
